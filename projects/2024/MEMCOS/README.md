@@ -5,20 +5,15 @@
 **2024 年全国总决赛二等奖**　　MEMCOS<br>
 **参赛队员**　张洛源、钟家堯、段子豪
 
-[原始仓库](https://gitlab.eduxiji.net/T202418123993145/project2210132-239550)　[技术报告（62 页）](https://gitlab.eduxiji.net/T202418123993145/project2210132-239550/-/blob/main/MEMCOS%E8%AE%BE%E8%AE%A1%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3.pdf)　[设计图](https://gitlab.eduxiji.net/T202418123993145/project2210132-239550/-/blob/main/assets/overview-2.png)
+[GitLab 原仓库](https://gitlab.eduxiji.net/T202418123993145/project2210132-239550)　[技术报告（62 页）](report.pdf)
 
 多级内存系统需要决定哪些页面值得放在容量有限的高速内存中。MEMCOS 从 Intel PEBS 硬件采样入手，引入基于页表项的访问检测，按照近期访问情况划分冷热页面。随着工作负载变化，系统调整页面所在的内存层级，在访问延迟和迁移开销之间取舍。
 
-## 核心流程
+## 系统架构
 
-```mermaid
-flowchart LR
-    A["访存采样"] --> B["冷热页分类"]
-    B --> C["快速层容量估计"]
-    C --> D["分层放置与迁移"]
-    classDef accent fill:#075577,color:#fff,stroke:#075577
-    class C accent
-```
+![MEMCOS 原项目图示](architecture.png)
+
+<sub>[查看原图](https://gitlab.eduxiji.net/T202418123993145/project2210132-239550/-/blob/main/assets/overview-2.png)</sub>
 
 团队将热数据集大小与快速内存容量关联起来。识别过多热页会增加迁移压力，识别过少则可能闲置高速内存。
 
