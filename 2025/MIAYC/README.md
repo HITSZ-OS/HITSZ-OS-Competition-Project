@@ -10,9 +10,22 @@
 
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202518123996325/project2721707-304017)
 
+## 不同阶段的内存检查
+
+![MIAYC 项目图式](architecture.png)
+
+静态分析将风险信息传给动态检测器，动态阶段合并冗余检查。部署阶段改用采样，控制持续观测的成本。
+
+以越界访问为例，开发时可以寻找使数组下标越界的输入条件，测试时可以记录触发错误的具体访问。在线运行时，持续检查每一次访问的成本较高，因此还要考虑如何选择采样点，以及低频错误被漏掉的可能性。
+
+## 实验与验证
+
+**Juliet 内存错误测试集，动态检测器对比原始 ASan**
+
+团队报告插桩数量减少 80%，同时准确率下降 5%。两项指标共同体现检测覆盖和运行开销之间的取舍。
+
 ## 项目资料
 
-- [项目图式](architecture.png)
 - [技术报告（108 页）](report.pdf)
 - [实验资料](https://gitlab.eduxiji.net/T202518123996325/project2721707-304017/-/blob/main/image/dynamic_flowchart/all_benchmarks_performance.png)
 - [原图来源](https://gitlab.eduxiji.net/T202518123996325/project2721707-304017/-/blob/main/image/%E6%96%B0%E6%9E%B6%E6%9E%84.png)

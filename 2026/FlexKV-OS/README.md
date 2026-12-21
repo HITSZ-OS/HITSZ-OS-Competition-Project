@@ -10,9 +10,22 @@
 
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T2026181239911430/project3136859-389161)
 
+## 长对话中的内存分配
+
+![FlexKV-OS 项目图式](architecture.png)
+
+权重、KV Cache 与预取共享内存预算。保留高代价权重能减少重载，但会压缩可用上下文空间，因此需要联合决策。
+
+以连续生成多轮回答为例，历史上下文会不断占用新的缓存空间。此时若提前载入过多专家权重，下一轮就可能需要重新计算被挤出的上下文。判断预取是否划算，需要把等待权重载入的时间与恢复上下文的时间放在一起比较。
+
+## 实验与验证
+
+**Dense 模型，combined_auto 对比原生 llama.cpp**
+
+峰值常驻内存从 2,801.96 MB 降至 2,597.89 MB，减少 204.07 MB，降幅 7.28%。
+
 ## 项目资料
 
-- [项目图式](architecture.png)
 - [技术报告（78 页）](report.pdf)
 - [答辩稿 PPTX](slides.pptx)
 - [实验资料](https://gitlab.eduxiji.net/T2026181239911430/project3136859-389161/-/blob/merge-test/figures/test/fig01_repack_optimization.png)

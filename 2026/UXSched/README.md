@@ -10,9 +10,22 @@
 
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T2026181239910916/project3136859-388518)
 
+## 紧急推理请求如何插队
+
+![UXSched 项目图式](architecture.png)
+
+长任务进入硬件队列后难以让位。FineCut 缩短不可抢占区间，SchedUM 处理任务暂停后仍驻留的显存。
+
+当后台训练占满加速器时，前台推理请求要等到可切换的位置才能执行。即使算力已经让出，推理任务仍可能因显存不足而继续等待。要解释一次长尾延迟，就需要分别观察计算切换和显存可用的时间点。
+
+## 实验与验证
+
+**三类混合负载，高优先级任务的 P99 延迟**
+
+相对原生调度下降 43.7% 至 73.6%。相对已有的 UXSched Lv1 调度，降幅为 5.3% 至 15.6%。
+
 ## 项目资料
 
-- [项目图式](architecture.png)
 - [技术报告（104 页）](report.pdf)
 - [答辩稿 PDF](slides.pdf)
 - [实验资料](https://gitlab.eduxiji.net/T2026181239910916/project3136859-388518/-/blob/main/docs/img/a100_cutlass_finecut_p99.png)

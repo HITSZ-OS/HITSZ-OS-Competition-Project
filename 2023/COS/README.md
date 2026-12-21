@@ -10,9 +10,22 @@
 
 [项目原gitlab仓库](https://gitlab.eduxiji.net/202318123111334/proj134-cfs-based-userspace-scheduler)
 
+## 从调度决策到线程执行
+
+![COS 项目图式](architecture.jpg)
+
+易变的调度策略放在用户态，内核负责落实任务委派。评估时既看线程多久开始运行，也看引入干扰线程后最慢请求受到的影响。
+
+一次线程调度可以拆成两个时刻，用户态策略选定目标核心，以及线程真正开始在该核心上运行。两者之间的等待反映任务委派的成本。应用还可能受锁竞争和其他线程干扰，因此需要另测请求完成时间。
+
+## 实验与验证
+
+**任务委派机制测试**
+
+团队记录的线程调度至目标 CPU 并开始运行的延迟为 10 至 100 微秒。应用级尾延迟另以 RocksDB 测试衡量。
+
 ## 项目资料
 
-- [项目图式](architecture.jpg)
 - [技术报告（47 页）](report.pdf)
 - [答辩稿 PPTX](slides.pptx)
 - [演示视频](https://gitlab.eduxiji.net/202318123111334/proj134-cfs-based-userspace-scheduler/-/blob/main/video/%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4)

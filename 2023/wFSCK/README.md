@@ -10,9 +10,22 @@
 
 [项目原gitlab仓库](https://gitlab.eduxiji.net/202318123111448/project1466467-176440)
 
+## 文件检查与前台负载
+
+![wFSCK 项目图式](architecture.png)
+
+前台程序和检查工具会争用 CPU。团队按系统负载调整工作线程数，同时记录可在后续挂载时复用的信息。
+
+空闲时增加检查线程，有机会更快完成元数据扫描。前台程序开始密集计算后，继续保持相同并发度可能拖慢用户任务。测试动态线程策略时，需要同时记录检查完成时间和前台程序的处理进度。
+
+## 实验与验证
+
+**与 stress 并行运行，对比固定与动态线程数**
+
+动态调整减轻了检查任务对前台压力程序的影响，团队测得 wFSCK 自身性能下降不超过 5%。
+
 ## 项目资料
 
-- [项目图式](architecture.png)
 - [技术报告（86 页）](report.pdf)
 - [答辩稿领取说明](https://gitlab.eduxiji.net/202318123111448/project1466467-176440/-/blob/main/ppt/readme.md)
 - [实验资料](https://gitlab.eduxiji.net/202318123111448/project1466467-176440/-/blob/main/img/wfsck%E5%8A%A8%E6%80%81%E8%B0%83%E6%95%B4%E7%BA%BF%E7%A8%8B%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95.png)
