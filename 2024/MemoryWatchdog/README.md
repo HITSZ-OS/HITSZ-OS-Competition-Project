@@ -1,6 +1,6 @@
-# MemoryWatchdog 堆异常检测
+# 项目：MemoryWatchdog 堆异常检测
 
-**2024 年全国总决赛二等奖**<br>
+**关键成果：** 2024 年全国总决赛二等奖<br>
 **队伍：** MemoryWatchdog<br>
 **队员：** 李羿廷、孔维志、俞郅吉
 

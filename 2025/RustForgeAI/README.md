@@ -1,6 +1,6 @@
-# RustForgeAI C 到 Rust 自动转译
+# 项目：RustForgeAI C 到 Rust 自动转译
 
-**2025 年全国总决赛三等奖**<br>
+**关键成果：** 2025 年全国总决赛三等奖<br>
 **队伍：** RustForgeAI<br>
 **队员：** 连牛、彭相儒、段伊樊
 
