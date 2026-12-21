@@ -70,23 +70,9 @@
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T2026181239911430/project3136859-389161)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（78 页）](2026/FlexKV-OS/report.pdf)　[答辩稿 PPTX](2026/FlexKV-OS/slides.pptx)　[实验资料](https://gitlab.eduxiji.net/T2026181239911430/project3136859-389161/-/blob/merge-test/figures/test/fig01_repack_optimization.png)
+<summary>项目图式</summary>
 
 ![FlexKV-OS 原项目图示](2026/FlexKV-OS/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T2026181239911430/project3136859-389161/-/blob/merge-test/figures/flow/main.png)</sub>
-
-权重、KV Cache 与预取共享内存预算。保留高代价权重能减少重载，但会压缩可用上下文空间，因此需要联合决策。
-
-**实验与验证**
-
-**Dense 模型，combined_auto 对比原生 llama.cpp**
-
-峰值常驻内存从 2,801.96 MB 降至 2,597.89 MB，减少 204.07 MB，降幅 7.28%。
-
-> 答辩稿标题使用 Flex-OS，项目仓库使用 FlexKV-OS。
 
 </details>
 
@@ -108,23 +94,9 @@
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T2026181239911012/project3136859-388695)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[决赛一阶段报告（58 页）](2026/XiUOS/report.pdf)　[答辩稿 PDF](2026/XiUOS/slides.pdf)　[答辩视频](https://gitlab.eduxiji.net/T2026181239911012/project3136859-388695/-/blob/main/docs/%E7%AD%94%E8%BE%A9%E8%A7%86%E9%A2%91.mp4)　[实验资料](https://gitlab.eduxiji.net/T2026181239911012/project3136859-388695/-/blob/main/pics/unit_tests.png)
+<summary>项目图式</summary>
 
 ![XiUOS 原项目图示](2026/XiUOS/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T2026181239911012/project3136859-388695/-/blob/main/pics/architecture.png)</sub>
-
-对时序敏感的控制循环放在硬件中断中。上电校准、CAN 注册和故障恢复交给 XiUOS 任务，避免占用控制周期。
-
-**实验与验证**
-
-**x86 主机上的 14 项控制算法单元测试**
-
-FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。该测试衡量计算精度，不能直接推断实机关节的时延。
-
-> 报告为决赛第一阶段版本，另列答辩稿与汇报视频。
 
 </details>
 
@@ -146,21 +118,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T2026181239910902/project3136859-388504)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（76 页）](2026/Asterinas-EXT4/report.pdf)　[答辩稿 PPTX](2026/Asterinas-EXT4/slides.pptx)　[演示视频](https://gitlab.eduxiji.net/T2026181239910902/project3136859-388504/-/blob/main/%E5%8A%9F%E8%83%BD%E5%B1%95%E7%A4%BA%E8%A7%86%E9%A2%91.mp4)　[实验资料](https://gitlab.eduxiji.net/T2026181239910902/project3136859-388504/-/blob/main/docs/image/concurrent-write-throughput.png)
+<summary>项目图式</summary>
 
 ![Asterinas-EXT4 原项目图示](2026/Asterinas-EXT4/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T2026181239910902/project3136859-388504/-/blob/main/docs/image/architecture-overview-v2.png)</sub>
-
-并发写入与断电恢复分别覆盖运行中和重启后的正确性。日志提交顺序决定哪些修改能在重启后恢复。
-
-**实验与验证**
-
-**同一文件并发写入，fio 的 numjobs 从 2 增至 4**
-
-吞吐量分别为 1,380 和 2,446 MB/s，相当于对应 Linux EXT4 基线的 103% 和 111%。
 
 </details>
 
@@ -182,21 +142,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T2026181239911181/project3136859-388940)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（70 页）](2026/ROS2-DDS/report.pdf)　[答辩稿 PPTX](2026/ROS2-DDS/slides.pptx)　[演示视频](https://gitlab.eduxiji.net/T2026181239911181/project3136859-388940/-/blob/main/%E8%A7%86%E9%A2%91/%E5%8A%A8%E6%80%81FastDDS%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4)　[实验资料](https://gitlab.eduxiji.net/T2026181239911181/project3136859-388940/-/blob/main/image/ppt_network_task.png)
+<summary>项目图式</summary>
 
 ![ROS2-DDS 原项目图示](2026/ROS2-DDS/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T2026181239911181/project3136859-388940/-/blob/main/image/overview.png)</sub>
-
-速度指令只需保留最新一条，惯导消息则更重视连续性。团队为两类话题分别配置队列深度和可靠性。
-
-**实验与验证**
-
-**限带宽与丢包干扰下的 /imu 话题**
-
-调整 QoS 后丢包率从 8.775% 降到 5.063%。继续叠加 DDS 参数调优时，部分话题反而出现回退。
 
 </details>
 
@@ -218,21 +166,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T2026181239910916/project3136859-388518)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（104 页）](2026/UXSched/report.pdf)　[答辩稿 PDF](2026/UXSched/slides.pdf)　[实验资料](https://gitlab.eduxiji.net/T2026181239910916/project3136859-388518/-/blob/main/docs/img/a100_cutlass_finecut_p99.png)
+<summary>项目图式</summary>
 
 ![UXSched 原项目图示](2026/UXSched/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T2026181239910916/project3136859-388518/-/blob/main/docs/img/uxsched-architecture-final.png)</sub>
-
-长任务进入硬件队列后难以让位。FineCut 缩短不可抢占区间，SchedUM 处理任务暂停后仍驻留的显存。
-
-**实验与验证**
-
-**三类混合负载，高优先级任务的 P99 延迟**
-
-相对原生调度下降 43.7% 至 73.6%。相对已有的 UXSched Lv1 调度，降幅为 5.3% 至 15.6%。
 
 </details>
 
@@ -254,23 +190,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T2026181239911255/project3136859-389009)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（53 页）](2026/xPipeANN/report.pdf)　[答辩稿 PDF](2026/xPipeANN/slides.pdf)　[演示视频](https://gitlab.eduxiji.net/T2026181239911255/project3136859-389009/-/blob/main/docs/xPipeANN_demo.mp4)　[实验资料](https://gitlab.eduxiji.net/T2026181239911255/project3136859-389009/-/blob/main/images/benchmark-latency-io-recall.png)
+<summary>项目图式</summary>
 
 ![xPipeANN 原项目图示](2026/xPipeANN/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T2026181239911255/project3136859-389009/-/blob/main/images/xpipeann-architecture.png)</sub>
-
-查询路径减少 SSD 随机读取，更新路径通过预写日志保留新增数据。比较不同缓存方案时还要观察召回率和尾延迟。
-
-**实验与验证**
-
-**SIFT100K，R64/PQ64，单线程重复三次**
-
-吞吐量为 1,683.58 ± 2.44 QPS，P99 延迟为 1,011.00 ± 10.15 微秒，每次查询平均约 9.97 次 I/O。
-
-> 决赛材料使用 ChronoRecall 名称。底层检索引擎为 xPipeANN，上层记忆服务在答辩中也称 Recaller。
 
 </details>
 
@@ -294,23 +216,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202518123995581/project2721707-301645)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（61 页）](2025/eFUSE/report.pdf)　[答辩稿 PPTX](2025/eFUSE/slides.pptx)　[演示视频](https://gitlab.eduxiji.net/T202518123995581/project2721707-301645/-/blob/main/eFuse%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91_%E5%86%B3%E8%B5%9B.mp4)　[实验资料](https://gitlab.eduxiji.net/T202518123995581/project2721707-301645/-/blob/main/images/%E5%86%B3%E8%B5%9B%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C%E5%9B%BE1.png)
+<summary>项目图式</summary>
 
 ![eFUSE 原项目图示](2025/eFUSE/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T202518123995581/project2721707-301645/-/blob/main/images/13.efuse%E7%BB%93%E6%9E%84%E5%9B%BE%E5%86%B3%E8%B5%9B%E7%89%88.png)</sub>
-
-频繁访问的小文件适合利用内核缓存；对缓存命中率较低的读请求，直通路径可以减少往返开销。多核请求队列进一步缓解排队。
-
-**实验与验证**
-
-**对比原始 FUSE，分别测试单文件小块随机读和多文件混合读写**
-
-团队报告单文件负载性能提升约 1.5 至 2 倍，多文件负载提升约 3 至 4 倍。不同访问模式下收益差异明显。
-
-> 答辩稿取自团队参赛仓库的历史提交 `dbd44c21`，现场使用的版本可能有所不同。
 
 </details>
 
@@ -332,21 +240,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202518123995935/project2721707-303140)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（95 页）](2025/KFC-agent/report.pdf)　[答辩稿 PDF](2025/KFC-agent/slides.pdf)　[实验资料](https://gitlab.eduxiji.net/T202518123995935/project2721707-303140/-/blob/main/pics/all_result-v2.png)
+<summary>项目图式</summary>
 
 ![KFC-agent 原项目图示](2025/KFC-agent/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T202518123995935/project2721707-303140/-/blob/main/pics/architecture.png)</sub>
-
-崩溃栈上的文件不一定是实际修改点。智能体可以在隔离环境中反复查询调用关系和源码，根据工具返回的信息调整下一步操作。
-
-**实验与验证**
-
-**kbench，DeepSeek-V3，每题 4 个候选补丁**
-
-团队报告的执行成功率为 60.22%，相同设置下 kGym 为 6.45%。执行成功并不等于补丁已经完全修复缺陷。
 
 </details>
 
@@ -368,23 +264,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202518123996325/project2721707-304017)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（108 页）](2025/MIAYC/report.pdf)　[实验资料](https://gitlab.eduxiji.net/T202518123996325/project2721707-304017/-/blob/main/image/dynamic_flowchart/all_benchmarks_performance.png)
+<summary>项目图式</summary>
 
 ![MIAYC 原项目图示](2025/MIAYC/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T202518123996325/project2721707-304017/-/blob/main/image/%E6%96%B0%E6%9E%B6%E6%9E%84.png)</sub>
-
-静态分析将风险信息传给动态检测器，动态阶段合并冗余检查。部署阶段改用采样，控制持续观测的成本。
-
-**实验与验证**
-
-**Juliet 内存错误测试集，动态检测器对比原始 ASan**
-
-团队报告插桩数量减少 80%，同时准确率下降 5%。两项指标共同体现检测覆盖和运行开销之间的取舍。
-
-> 队伍说明答辩稿另行提交，当前分支未收录。
 
 </details>
 
@@ -406,27 +288,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202518123995967/project2721707-303300)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-
+<summary>项目图式</summary>
 
 ![NeuTrace 原项目图示](2025/NeuTrace/architecture.png)
-
-<sub>NeuTracer 总体架构，取自团队公开版项目说明</sub>
-
-采集端将多层事件传给服务端，分析端分别检测显存泄漏、碎片化和神经网络异常。MDTP 视图以时间和地址空间展示显存的分配与回收，便于区分持续占用与空闲块分散。
-
-**实验与验证**
-
-**六组 AI 工作负载的分模块开销**
-
-以未开启监控时的运行时间为 1，GPU、操作系统、Python 三个模块分别为 1.00–1.04、1.00–1.03 和 1.00–1.04。下图选取其中四组。各模块为单独测试，不能据此推断同时开启时的总开销。
-
-![四组工作负载的归一化运行时间](2025/NeuTrace/performance.png)
-
-> 目前可核实的公开材料包括架构图和性能测试图，未找到完整决赛报告。
-
-[材料许可说明](2025/NeuTrace/NOTICE.txt)
 
 </details>
 
@@ -448,23 +312,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202518123995806/project2721707-302602)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（89 页）](2025/eOMP/report.pdf)　[幻灯片源文件](https://gitlab.eduxiji.net/T202518123995806/project2721707-302602/-/blob/main/typ/pre.typ)
+<summary>项目图式</summary>
 
 ![eOMP 原项目图示](2025/eOMP/architecture.png)
-
-<sub>eOMP 设计架构，技术报告第 23 页图 11</sub>
-
-工作窃取要同时决定向谁取任务、一次取多少。选择负载较高的线程作为来源，并自适应调整窃取比例，可以减少重复协调。
-
-**实验与验证**
-
-**工作窃取策略对照实验**
-
-团队报告调度开销约降低 30%。该指标描述调度本身的成本，应用总耗时还取决于计算量和任务划分。
-
-> [决赛材料领取说明](https://gitlab.eduxiji.net/T202518123995806/project2721707-302602#决赛文件)中列有幻灯片和视频的网盘入口。
 
 </details>
 
@@ -486,23 +336,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202518123995576/project2721707-301638)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（88 页）](2025/RustForgeAI/report.pdf)
+<summary>项目图式</summary>
 
 ![RustForgeAI 原项目图示](2025/RustForgeAI/architecture.png)
-
-<sub>RustForgeAI 决赛整体架构，取自团队公开版项目说明</sub>
-
-决赛版本将编译器反馈纳入自动纠错过程。系统检索相关代码与 Rust 知识，压缩补丁上下文，再借助静态和动态分析检查生成结果，逐步减少不安全代码。
-
-**实验与验证**
-
-**检索增强对编译通过率的影响**
-
-在团队的消融实验中，启用检索增强后，RustForgeAI-D 的编译通过率从 29.67% 提高到 31.90%，增加 2.23 个百分点。编译通过只能说明代码符合编译器要求，行为等价仍需独立测试。
-
-[材料许可说明](2025/RustForgeAI/NOTICE.txt)
 
 </details>
 
@@ -524,23 +360,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202518123995601/project2721707-301682)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（189 页）](2025/nfsdig/report.pdf)　[答辩稿 PPTX](2025/nfsdig/slides.pptx)　[演示视频](https://gitlab.eduxiji.net/T202518123995601/project2721707-301682/-/blob/master/NFSDIG%E5%8A%9F%E8%83%BD%E5%B1%95%E7%A4%BA%E8%A7%86%E9%A2%91%EF%BC%88%E5%86%B3%E8%B5%9B%EF%BC%89.mp4)　[实验资料](https://gitlab.eduxiji.net/T202518123995601/project2721707-301682/-/blob/master/doc/images/capes_comparison_throughput.png)
+<summary>项目图式</summary>
 
 ![nfsdig 原项目图示](2025/nfsdig/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T202518123995601/project2721707-301682/-/blob/master/doc/images/all_nfsdig.png)</sub>
-
-离线阶段为各类负载建立参数库。在线阶段先判断负载类型，再切换配置，减少直接在运行系统上反复试错的成本。
-
-**实验与验证**
-
-**参赛团队的真实负载测试，默认配置为基线**
-
-吞吐量提升 35%，延时降低 40%。复用配置时需重新核对请求大小、并发度和读写比例。
-
-> 答辩稿取自团队参赛仓库的历史提交 `a8a6f3e4`，现场使用的版本可能有所不同。
 
 </details>
 
@@ -564,21 +386,9 @@ FastSinCos 最大误差为 1.7 × 10⁻⁵，低于 10⁻⁴ 的设计阈值。�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202418123993141/project2210132-239544)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（45 页）](2024/IOMP/report.pdf)　[实验资料](https://gitlab.eduxiji.net/T202418123993141/project2210132-239544/-/blob/openmp/assets/workStealingBoxplot.png)
+<summary>项目图式</summary>
 
 ![IOMP 原项目图示](2024/IOMP/architecture.png)
-
-<sub>OpenMP 线程分发策略流程，技术报告第 13 页图 4</sub>
-
-CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策略寻找合适的工作来源。两个机制分别处理初始分配和运行时不均衡。
-
-**实验与验证**
-
-**Best Victim 工作窃取与 LLVM OpenMP 对照**
-
-在团队选用的测试负载上，性能约提升 9.55%。另有 64 核模拟环境下的资源分发实验。
 
 </details>
 
@@ -600,21 +410,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202418123993099/project2210132-239264)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（99 页）](2024/eNFSanalyzer/report.pdf)　[演示视频](https://gitlab.eduxiji.net/T202418123993099/project2210132-239264/-/blob/main/%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4)
+<summary>项目图式</summary>
 
 ![eNFSanalyzer 原项目图示](2024/eNFSanalyzer/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T202418123993099/project2210132-239264/-/blob/main/images/framework.png)</sub>
-
-单次读请求总耗时不能直接说明慢在哪里。团队主动改变网络延迟，观察工具是否能够跟随瓶颈变化修正判断。
-
-**实验与验证**
-
-**向读请求额外注入 0、3、6、9 和 12 ms 网络时延**
-
-增加 0 或 3 ms 时，工具判断客户端系统开销占主导；增至 6、9 和 12 ms 时，判断转为网络开销占主导。
 
 </details>
 
@@ -636,21 +434,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202418123993127/project2210132-239491)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（74 页）](2024/JFUSE/report.pdf)　[实验资料](https://gitlab.eduxiji.net/T202418123993127/project2210132-239491/-/blob/main/assets/benchmark_0730.png)
+<summary>项目图式</summary>
 
 ![JFUSE 原项目图示](2024/JFUSE/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T202418123993127/project2210132-239491/-/blob/main/assets/arch.png)</sub>
-
-目录操作和大文件访问的瓶颈不同。项目将监测结果用于选择处理路径，并用系统调用次数和耗时解释性能变化。
-
-**实验与验证**
-
-**CREATE 元数据操作，每秒完成的请求数**
-
-传统 FUSE 为 9,993.59，优化后为 14,995.15，约提升 50%。该结果针对文件创建操作。
 
 </details>
 
@@ -672,21 +458,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202418123993145/project2210132-239550)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（62 页）](2024/MEMCOS/report.pdf)
+<summary>项目图式</summary>
 
 ![MEMCOS 原项目图示](2024/MEMCOS/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T202418123993145/project2210132-239550/-/blob/main/assets/overview-2.png)</sub>
-
-团队将热数据集大小与快速内存容量关联起来。识别过多热页会增加迁移压力，识别过少则可能闲置高速内存。
-
-**实验与验证**
-
-**内存感知与页面管理的额外成本**
-
-团队在目标完成表中报告整体额外开销不超过 5%。不同硬件上还应单独检验采样频率和迁移成本。
 
 </details>
 
@@ -708,23 +482,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/T202418123993179/project2210132-239639)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（103 页）](2024/MemoryWatchdog/report.pdf)　[实验资料](https://gitlab.eduxiji.net/T202418123993179/project2210132-239639/-/blob/main/pic/ThresholdBar.png)
+<summary>项目图式</summary>
 
 ![MemoryWatchdog 原项目图示](2024/MemoryWatchdog/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/T202418123993179/project2210132-239639/-/blob/main/pic/arch_2_stage.png)</sub>
-
-代价模型按阈值决定保留哪些检测指令。降低运行开销时需要同步检查检错能力，避免只根据运行速度选择阈值。
-
-**实验与验证**
-
-**SPEC 的 11 个负载，Threshold 设为 0.2**
-
-相对 ASan，运行时开销平均减少 35.32%。其中 hmmer 的开销减少 58.38%，高于整组平均值。
-
-> 选用决赛第二阶段技术报告。
 
 </details>
 
@@ -748,21 +508,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/202318123111334/proj134-cfs-based-userspace-scheduler)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（47 页）](2023/COS/report.pdf)　[答辩稿 PPTX](2023/COS/slides.pptx)　[演示视频](https://gitlab.eduxiji.net/202318123111334/proj134-cfs-based-userspace-scheduler/-/blob/main/video/%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4)　[实验资料](https://gitlab.eduxiji.net/202318123111334/proj134-cfs-based-userspace-scheduler/-/blob/main/README-img/td1.jpg)
+<summary>项目图式</summary>
 
 ![COS 原项目图示](2023/COS/architecture.jpg)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/202318123111334/proj134-cfs-based-userspace-scheduler/-/blob/main/README-img/%E6%80%BB%E4%BD%93%E6%9E%B6%E6%9E%84.jpg)</sub>
-
-易变的调度策略放在用户态，内核负责落实任务委派。评估时既看线程多久开始运行，也看引入干扰线程后最慢请求受到的影响。
-
-**实验与验证**
-
-**任务委派机制测试**
-
-团队记录的线程调度至目标 CPU 并开始运行的延迟为 10 至 100 微秒。应用级尾延迟另以 RocksDB 测试衡量。
 
 </details>
 
@@ -784,23 +532,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/202318123111333/project1466467-176092)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（57 页）](2023/SUMP/report.pdf)　[实验资料](https://gitlab.eduxiji.net/202318123111333/project1466467-176092/-/blob/main/assets/fig7-%E7%94%A8%E6%88%B7%E6%80%81%E5%86%85%E6%A0%B8%E6%80%81%E5%AF%B9%E6%AF%941-1-100-100MBps%E9%99%90%E9%80%9F.png)
+<summary>项目图式</summary>
 
 ![SUMP 原项目图示](2023/SUMP/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/202318123111333/project1466467-176092/-/blob/main/docs/assets/fig11-general_framework.png)</sub>
-
-应用看到一个逻辑设备，底层可以通过多条物理路径访问同一块盘。团队在相同的负载均衡算法下比较用户态和内核态实现。
-
-**实验与验证**
-
-**iSCSI 协议，四条带宽受限且不均衡的路径**
-
-使用相同 NVMe 磁盘、I/O 规模和队列深度算法时，团队报告用户态方案相对内核态多路径性能提升约 30%。
-
-> 团队另提供[在线技术文档](https://d-sun-cs.github.io/bugmaker-proj113)。
 
 </details>
 
@@ -822,23 +556,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/202318123111316/project1466467-176078)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（221 页）](2023/BoesFS/report.pdf)　[答辩稿 PDF](2023/BoesFS/slides.pdf)　[实验资料](https://gitlab.eduxiji.net/202318123111316/project1466467-176078/-/blob/main/images/%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E6%B5%8B%E8%AF%95%E7%BB%93%E6%9E%9C.png)
+<summary>项目图式</summary>
 
 ![BoesFS 原项目图示](2023/BoesFS/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/202318123111316/project1466467-176078/-/blob/main/images/BoesFS%E6%9E%B6%E6%9E%84.png)</sub>
-
-命名空间限定隔离范围，权限规则决定进程可执行的文件操作。将规则放入 Map 后，策略更新无需重新编译整个沙盒。
-
-**实验与验证**
-
-**沙盒开启前后的多维性能测试**
-
-团队报告 BoesFS 的性能开销约为 5% 至 7%。访问控制正确性另通过权限规则测试检查。
-
-> 答辩稿为静态 PDF，内嵌演示请看[原始幻灯片](https://gitlab.eduxiji.net/202318123111316/project1466467-176078/-/blob/main/boesfs%2B%E5%93%88%E5%B0%94%E6%BB%A8%E5%B7%A5%E4%B8%9A%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%B7%B1%E5%9C%B3%EF%BC%89.pptx)。
 
 </details>
 
@@ -860,21 +580,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/202318123111448/project1466467-176440)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（86 页）](2023/wFSCK/report.pdf)　[答辩稿领取说明](https://gitlab.eduxiji.net/202318123111448/project1466467-176440/-/blob/main/ppt/readme.md)　[实验资料](https://gitlab.eduxiji.net/202318123111448/project1466467-176440/-/blob/main/img/wfsck%E5%8A%A8%E6%80%81%E8%B0%83%E6%95%B4%E7%BA%BF%E7%A8%8B%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95.png)
+<summary>项目图式</summary>
 
 ![wFSCK 原项目图示](2023/wFSCK/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/202318123111448/project1466467-176440/-/blob/main/img/%E6%9E%B6%E6%9E%84.png)</sub>
-
-前台程序和检查工具会争用 CPU。团队按系统负载调整工作线程数，同时记录可在后续挂载时复用的信息。
-
-**实验与验证**
-
-**与 stress 并行运行，对比固定与动态线程数**
-
-动态调整减轻了检查任务对前台压力程序的影响，团队测得 wFSCK 自身性能下降不超过 5%。
 
 </details>
 
@@ -896,23 +604,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/202318123111305/project1466467-176007)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（104 页）](2023/eBPF-NFS/report.pdf)　[演示视频](https://gitlab.eduxiji.net/202318123111305/project1466467-176007/-/blob/master/videos/%E6%80%A7%E8%83%BD%E6%BC%94%E7%A4%BA%28bgm%29.mp4)
+<summary>项目图式</summary>
 
 ![eBPF-NFS 原项目图示](2023/eBPF-NFS/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/202318123111305/project1466467-176007/-/blob/master/assets/%E5%86%B3%E8%B5%9B%E9%A1%B9%E7%9B%AE%E6%A1%86%E6%9E%B6.png)</sub>
-
-入口程序提取参数并检查访问权限，内核模块协助完成读取。团队将测试客户端由脚本改为 C 程序，降低与文件访问无关的开销。
-
-**实验与验证**
-
-**决赛客户端测试，以 NFS-Ganesha 为基线**
-
-团队报告元数据操作性能提升 51.2%，读操作性能提升约 39.3%。两项结果使用不同操作类型。
-
-> 项目在决赛报告中使用 kNFS 名称。
 
 </details>
 
@@ -934,21 +628,9 @@ CRSS 先规避已经繁忙的核心，线程空闲后再通过 Best Victim 策�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/202318123111358/project1466467-176094)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（81 页）](2023/AquaFS/report.pdf)　[实验资料](https://gitlab.eduxiji.net/202318123111358/project1466467-176094/-/blob/main/README.assets/RAID5.png)
+<summary>项目图式</summary>
 
 ![AquaFS 原项目图示](2023/AquaFS/architecture.png)
-
-<sub>AquaFS 整体架构，技术报告第 39 页图 21　[设计说明](https://gitlab.eduxiji.net/202318123111358/project1466467-176094/-/blob/main/docs/%E7%A0%94%E7%A9%B6%E6%96%B9%E5%90%91/%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84.md)</sub>
-
-将 RAID 策略放到分区层后，不同数据可以采用不同布局。团队分别检查正常状态下的读写和存储区域离线后的恢复。
-
-**实验与验证**
-
-**全盘及分区 RAID 模式下的 RocksDB 读写**
-
-两种布局均通过读写测试。团队还将一个 zone 置为离线，验证了项目实现中的恢复逻辑。
 
 </details>
 
@@ -972,21 +654,9 @@ OSdetector 以单个进程为观测对象，通过 eBPF 周期性记录 CPU 使�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/CH3CHOHCH3/project788067-124730)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（77 页）](2022/OSdetector/report.pdf)　[目标完成情况](https://gitlab.eduxiji.net/CH3CHOHCH3/project788067-124730/-/blob/master/images/obj.png)
+<summary>项目图式</summary>
 
 ![OSdetector 原项目图示](2022/OSdetector/architecture.png)
-
-<sub>[查看原图](https://gitlab.eduxiji.net/CH3CHOHCH3/project788067-124730/-/blob/master/images/struct.png)</sub>
-
-采集模块和检测算法通过时序文件解耦。同一批采样数据可用于比较多种方法，排查时可把异常时段与系统调用变化对齐。
-
-**实验与验证**
-
-**按异常窗口计算 F1 分数**
-
-JumpStarter 的三个数据集得分分别为 80.50%、80.78% 和 96.08%。同一时间窗口内的异常按事件统计，不能直接与逐点判定的结果比较。
 
 </details>
 
@@ -1008,20 +678,18 @@ JumpStarter 的三个数据集得分分别为 80.50%、80.78% 和 96.08%。同�
 [项目原gitlab仓库](https://gitlab.eduxiji.net/why/project788067-124640)
 
 <details>
-<summary>原项目图示与实验结果</summary>
-
-[技术报告（103 页）](2022/YOUBIFS/report.pdf)　[答辩稿 PPTX](2022/YOUBIFS/slides.pptx)　[演示视频](https://gitlab.eduxiji.net/why/project788067-124640/-/blob/master/%E5%86%B3%E8%B5%9B%E8%A7%86%E9%A2%91%E6%BC%94%E7%A4%BA.mp4)
+<summary>项目图式</summary>
 
 ![YOUBIFS 原项目图示](2022/YOUBIFS/architecture.png)
 
-<sub>[查看原图](https://gitlab.eduxiji.net/why/project788067-124640/-/blob/master/images/%E9%A1%B9%E7%9B%AE%E6%A1%86%E5%9B%BE.png)</sub>
-
-难以压缩的数据会消耗额外 CPU 时间，统一采用高强度纠错也会增加访问成本。团队分别根据可压缩性和设备磨损程度选择策略。
-
-**实验与验证**
-
-**人为注入 5、12、30 和 60 位错误**
-
-团队报告四组测试中的自适应纠错均正常工作。实验针对指定的错误注入条件，实际设备还受磨损和错误分布影响。
-
 </details>
+
+---
+
+## 资料来源与使用说明
+
+本项目库由个人整理，供学习与交流。项目介绍依据各参赛队伍的原仓库、技术报告和答辩材料撰写。项目实现与实验数据请以团队原始资料为准，赛事信息以大赛组委会发布的内容为准。
+
+引用作品时，请注明项目名称、参赛队伍及原仓库链接。转载、修改或分发相关材料前，请查阅原项目的许可说明，必要时联系权利人取得授权。本仓库的收录不代表对各项目统一授权。
+
+如发现信息有误、链接失效或资料涉及署名及授权问题，欢迎通过 [Issues](https://github.com/Keyi-Feng/HITSZ-OS-Competition/issues) 提交项目名称和相关说明，以便核实、更正或移除。
