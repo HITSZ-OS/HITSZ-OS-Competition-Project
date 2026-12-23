@@ -2,7 +2,8 @@
 
 **关键成果：** 2025 年全国总决赛二等奖<br>
 **队伍：** 分久必合<br>
-**队员：** 吴比乐、林慧燕、马奕斌
+**队员：** 吴比乐、林慧燕、马奕斌<br>
+**赛题：** [proj317：高效用户态线程调度](https://github.com/oscomp/proj317--efficient-user-level-threads-scheduling-and-mapping)
 
 并行循环的迭代开销不均时，固定分块容易让一部分线程提前空闲。eOMP 在 LLVM OpenMP 中扩展循环分发策略，改进嵌套并行和任务窃取机制。团队还利用 eBPF 观察线程运行和 CPU 核心状态，分析不同策略对多应用混合负载的影响。
 

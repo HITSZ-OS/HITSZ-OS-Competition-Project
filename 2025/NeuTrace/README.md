@@ -2,7 +2,8 @@
 
 **关键成果：** 2025 年全国总决赛二等奖<br>
 **队伍：** NeuTrace<br>
-**队员：** 唐梓涵、贺浩博、陈启航
+**队员：** 唐梓涵、贺浩博、陈启航<br>
+**赛题：** [proj275：使用 eBPF 对 AI/ML 工作负载进行追踪和性能分析](https://github.com/oscomp/proj275-eBPF-for-AI-ML-tracking-and-performance-analysis)
 
 模型运行时显存持续增长，可能源于内存泄漏，也可能与显存碎片有关。NeuTrace 使用 eBPF 追踪 llama.cpp、vLLM 等框架的运行过程，在不修改框架代码的情况下采集性能数据。项目分别分析显存泄漏、碎片化和神经元异常，并通过可视化展示异常发生的过程。
 

@@ -2,7 +2,8 @@
 
 **关键成果：** 2024 年全国总决赛二等奖<br>
 **队伍：** code+7<br>
-**队员：** 卿正宇、李冠达、林颀聪
+**队员：** 卿正宇、李冠达、林颀聪<br>
+**赛题：** [proj293：基于 eBPF 的 NFS 文件系统故障分析](https://github.com/oscomp/proj293-Fault-Analysis-of-NFS-File-System-Based-on-eBPF)
 
 在云原生环境中，应用感知到的文件访问延迟往往跨越容器、内核和网络。eNFSanalyzer 使用 eBPF 采集 NFS 请求的性能数据，结合运行环境分析各阶段耗时。开发者可以从异常请求入手，定位故障环节，再比较调整前后的访问表现。
 
