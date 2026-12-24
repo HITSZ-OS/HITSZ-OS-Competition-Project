@@ -68,34 +68,46 @@
 
 ## 项目库清单
 
-| 年份 | 项目名 |
-| :--- | :--- |
-| 2026 年 | [FlexKV-OS 端侧推理内存优化](https://gitlab.eduxiji.net/T2026181239911430/project3136859-389161) |
-| 2026 年 | [XiUOS 机器人关节控制](https://gitlab.eduxiji.net/T2026181239911012/project3136859-388695) |
-| 2026 年 | [Asterinas 原生 EXT4 文件系统](https://gitlab.eduxiji.net/T2026181239910902/project3136859-388504) |
-| 2026 年 | [ROS 2 DDS 实时通信](https://gitlab.eduxiji.net/T2026181239911181/project3136859-388940) |
-| 2026 年 | [UXSched AI 加速器调度](https://gitlab.eduxiji.net/T2026181239910916/project3136859-388518) |
-| 2026 年 | [xPipeANN 智能体外存向量检索](https://gitlab.eduxiji.net/T2026181239911255/project3136859-389009) |
-| 2025 年 | [eFUSE 用户态文件系统加速](https://gitlab.eduxiji.net/T202518123995581/project2721707-301645) |
-| 2025 年 | [KFC-agent 内核故障修复](https://gitlab.eduxiji.net/T202518123995935/project2721707-303140) |
-| 2025 年 | [Memory Is All You Check 内存异常检测](https://gitlab.eduxiji.net/T202518123996325/project2721707-304017) |
-| 2025 年 | [NeuTrace AI 性能追踪](https://gitlab.eduxiji.net/T202518123995967/project2721707-303300) |
-| 2025 年 | [eOMP OpenMP 扩展调度](https://gitlab.eduxiji.net/T202518123995806/project2721707-302602) |
-| 2025 年 | [RustForgeAI C 到 Rust 自动转译](https://gitlab.eduxiji.net/T202518123995576/project2721707-301638) |
-| 2025 年 | [nfsdig NFS 观测与调优](https://gitlab.eduxiji.net/T202518123995601/project2721707-301682) |
-| 2024 年 | [IOMP System 用户态线程调度](https://gitlab.eduxiji.net/T202418123993141/project2210132-239544) |
-| 2024 年 | [eNFSanalyzer 云原生 NFS 诊断](https://gitlab.eduxiji.net/T202418123993099/project2210132-239264) |
-| 2024 年 | [JFUSE 场景自适应文件系统](https://gitlab.eduxiji.net/T202418123993127/project2210132-239491) |
-| 2024 年 | [MEMCOS 多级内存管理](https://gitlab.eduxiji.net/T202418123993145/project2210132-239550) |
-| 2024 年 | [MemoryWatchdog 堆异常检测](https://gitlab.eduxiji.net/T202418123993179/project2210132-239639) |
-| 2023 年 | [COS 用户态调度框架](https://gitlab.eduxiji.net/202318123111334/proj134-cfs-based-userspace-scheduler) |
-| 2023 年 | [SUMP Linux 用户态 I/O 多路径](https://gitlab.eduxiji.net/202318123111333/project1466467-176092) |
-| 2023 年 | [BoesFS 文件系统沙盒](https://gitlab.eduxiji.net/202318123111316/project1466467-176078) |
-| 2023 年 | [wFSCK F2FS 检查与恢复](https://gitlab.eduxiji.net/202318123111448/project1466467-176440) |
-| 2023 年 | [基于 eBPF 的网络文件系统](https://gitlab.eduxiji.net/202318123111305/project1466467-176007) |
-| 2023 年 | [AquaFS 智能文件系统](https://gitlab.eduxiji.net/202318123111358/project1466467-176094) |
-| 2022 年 | [OSdetector 进程级异常检测](https://gitlab.eduxiji.net/CH3CHOHCH3/project788067-124730) |
-| 2022 年 | [YOUBIFS 智能闪存文件系统](https://gitlab.eduxiji.net/why/project788067-124640) |
+**2026 年**
+
+- [FlexKV-OS 端侧推理内存优化](https://gitlab.eduxiji.net/T2026181239911430/project3136859-389161)
+- [XiUOS 机器人关节控制](https://gitlab.eduxiji.net/T2026181239911012/project3136859-388695)
+- [Asterinas 原生 EXT4 文件系统](https://gitlab.eduxiji.net/T2026181239910902/project3136859-388504)
+- [ROS 2 DDS 实时通信](https://gitlab.eduxiji.net/T2026181239911181/project3136859-388940)
+- [UXSched AI 加速器调度](https://gitlab.eduxiji.net/T2026181239910916/project3136859-388518)
+- [xPipeANN 智能体外存向量检索](https://gitlab.eduxiji.net/T2026181239911255/project3136859-389009)
+
+**2025 年**
+
+- [eFUSE 用户态文件系统加速](https://gitlab.eduxiji.net/T202518123995581/project2721707-301645)
+- [KFC-agent 内核故障修复](https://gitlab.eduxiji.net/T202518123995935/project2721707-303140)
+- [Memory Is All You Check 内存异常检测](https://gitlab.eduxiji.net/T202518123996325/project2721707-304017)
+- [NeuTrace AI 性能追踪](https://gitlab.eduxiji.net/T202518123995967/project2721707-303300)
+- [eOMP OpenMP 扩展调度](https://gitlab.eduxiji.net/T202518123995806/project2721707-302602)
+- [RustForgeAI C 到 Rust 自动转译](https://gitlab.eduxiji.net/T202518123995576/project2721707-301638)
+- [nfsdig NFS 观测与调优](https://gitlab.eduxiji.net/T202518123995601/project2721707-301682)
+
+**2024 年**
+
+- [IOMP System 用户态线程调度](https://gitlab.eduxiji.net/T202418123993141/project2210132-239544)
+- [eNFSanalyzer 云原生 NFS 诊断](https://gitlab.eduxiji.net/T202418123993099/project2210132-239264)
+- [JFUSE 场景自适应文件系统](https://gitlab.eduxiji.net/T202418123993127/project2210132-239491)
+- [MEMCOS 多级内存管理](https://gitlab.eduxiji.net/T202418123993145/project2210132-239550)
+- [MemoryWatchdog 堆异常检测](https://gitlab.eduxiji.net/T202418123993179/project2210132-239639)
+
+**2023 年**
+
+- [COS 用户态调度框架](https://gitlab.eduxiji.net/202318123111334/proj134-cfs-based-userspace-scheduler)
+- [SUMP Linux 用户态 I/O 多路径](https://gitlab.eduxiji.net/202318123111333/project1466467-176092)
+- [BoesFS 文件系统沙盒](https://gitlab.eduxiji.net/202318123111316/project1466467-176078)
+- [wFSCK F2FS 检查与恢复](https://gitlab.eduxiji.net/202318123111448/project1466467-176440)
+- [基于 eBPF 的网络文件系统](https://gitlab.eduxiji.net/202318123111305/project1466467-176007)
+- [AquaFS 智能文件系统](https://gitlab.eduxiji.net/202318123111358/project1466467-176094)
+
+**2022 年**
+
+- [OSdetector 进程级异常检测](https://gitlab.eduxiji.net/CH3CHOHCH3/project788067-124730)
+- [YOUBIFS 智能闪存文件系统](https://gitlab.eduxiji.net/why/project788067-124640)
 
 ## 技术方向
 
